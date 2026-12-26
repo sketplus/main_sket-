@@ -1,1 +1,11 @@
 
+[
+  {
+    "id": "exemplo",
+    "name": "Projeto de exemplo",
+    "desc": "Troque por um projeto seu: coloque o arquivo exemplo.swb dentro da pasta projects/",
+    "version": "1.0",
+    "size": "1 MB",
+    "file": "exemplo.swb"
+  }
+]
